@@ -6,4 +6,5 @@
 
 **Outros**
 
+[Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU) <br>
 [COMO CRIAR E UTILIZAR UM REPOSITÓRIO NO GIT E GITHUB](https://www.youtube.com/watch?v=FL8RtqJJwmQ&list=PLcM_74VFgRhpyCtsNXyBUf27ZRbyQnEEb&index=3) <br>
