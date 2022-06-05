@@ -11,6 +11,7 @@
 [GIT E GITHUB PARA INICIANTES como criar um projeto](https://www.youtube.com/watch?v=g81FK-06bs0) <br>
 [Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU) <br>
 [COMO CRIAR E UTILIZAR UM REPOSITÓRIO NO GIT E GITHUB](https://www.youtube.com/watch?v=FL8RtqJJwmQ&list=PLcM_74VFgRhpyCtsNXyBUf27ZRbyQnEEb&index=3) <br>
+[O mínimo que você precisa saber sobre Git](https://www.youtube.com/watch?v=FK7ElAAnhPs) <br>
 
 **Comandos do dia a dia**
 
