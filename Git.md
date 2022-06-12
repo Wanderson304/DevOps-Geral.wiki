@@ -16,4 +16,7 @@
 
 **Comandos do dia a dia**
 
+**Voltar restaurar o arquivo a um estado anterior** <br>
+git checkout [Nome do arquico]
+
 
