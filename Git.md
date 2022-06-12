@@ -13,6 +13,7 @@
 **Outros**
 
 [**Como Enviar um Projeto para o GitHub Rápido e Fácil (Tutorial Windows**)](https://www.youtube.com/watch?v=aINs3ouaoJk) <br>
+[**COMO ENVIAR UM PROJETO PARA O GITHUB - PASSO A PASSO (2021)**](https://www.youtube.com/watch?v=EZN9-dKC5d8) <br>
 [GIT E GITHUB PARA INICIANTES como criar um projeto](https://www.youtube.com/watch?v=g81FK-06bs0) <br>
 [Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU) <br>
 [COMO CRIAR E UTILIZAR UM REPOSITÓRIO NO GIT E GITHUB](https://www.youtube.com/watch?v=FL8RtqJJwmQ&list=PLcM_74VFgRhpyCtsNXyBUf27ZRbyQnEEb&index=3) <br>
