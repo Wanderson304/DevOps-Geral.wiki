@@ -19,4 +19,7 @@
 **Voltar restaurar o arquivo a um estado anterior** <br>
 git checkout [Nome do arquico]
 
+**8Remover arquivo do stage apos ter adiciondo via git add** <br>
+git reset HEAD [nome do arquivo]
+
 
