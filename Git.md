@@ -15,7 +15,7 @@
 
 [**Como Enviar um Projeto para o GitHub Rápido e Fácil (Tutorial Windows**)](https://www.youtube.com/watch?v=aINs3ouaoJk) <br>
 [**COMO ENVIAR UM PROJETO PARA O GITHUB - PASSO A PASSO (2021)**](https://www.youtube.com/watch?v=EZN9-dKC5d8) <br>
-[**Configurar acesso SSH para acessar Github**](https://www.youtube.com/watch?v=7YVQLZp1jb0&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=16) - [[Precisar do OpenSSH instalado se for Windows]] [Doc Aqui](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)<br>
+[**Configurar acesso SSH para acessar Github**](https://www.youtube.com/watch?v=7YVQLZp1jb0&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=16) - [Doc Aqui](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) [[Precisar do OpenSSH instalado se for Windows]] <br>
 [GIT E GITHUB PARA INICIANTES como criar um projeto](https://www.youtube.com/watch?v=g81FK-06bs0) <br>
 [Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU) <br>
 [COMO CRIAR E UTILIZAR UM REPOSITÓRIO NO GIT E GITHUB](https://www.youtube.com/watch?v=FL8RtqJJwmQ&list=PLcM_74VFgRhpyCtsNXyBUf27ZRbyQnEEb&index=3) <br>
