@@ -23,6 +23,9 @@
 [**Desfazendo coisas com o reset - Git e Github para Iniciantes**](https://www.youtube.com/watch?v=FUOjLcYSj2s&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=12) <br>
 [Git Checkout - troca](https://www.atlassian.com/br/git/tutorials/using-branches/git-checkout) <br>
 
+[Deploy automático com GIT e Netlify](https://tableless.com.br/deploy-automatico-com-git-netlify/?utm_source=tablelessRelatedLink) <br>
+[Automatizando a instalação (deploy) e atualização de sites com Git.](https://pt.wikiversity.org/wiki/Automatizando_a_instala%C3%A7%C3%A3o_(deploy)_e_atualiza%C3%A7%C3%A3o_de_sites_com_Git.) - [[Boa opção]]<br>
+
 **Comandos do dia a dia**
 
 **Voltar restaurar o arquivo a um estado anterior** <br>
