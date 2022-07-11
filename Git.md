@@ -24,7 +24,9 @@
 [Git Checkout - troca](https://www.atlassian.com/br/git/tutorials/using-branches/git-checkout) <br>
 
 [Deploy automático com GIT e Netlify](https://tableless.com.br/deploy-automatico-com-git-netlify/?utm_source=tablelessRelatedLink) <br>
-[Automatizando a instalação (deploy) e atualização de sites com Git.](https://pt.wikiversity.org/wiki/Automatizando_a_instala%C3%A7%C3%A3o_(deploy)_e_atualiza%C3%A7%C3%A3o_de_sites_com_Git.) - [[Boa opção]]<br>
+[Automatizando atualização de aplicação com Git](https://rafaelcouto.com.br/automatizando-atualizacao-de-aplicacao-com-git/) - [[Opção 01]] <br>
+[Automatizando a instalação (deploy) e atualização de sites com Git.](https://pt.wikiversity.org/wiki/Automatizando_a_instala%C3%A7%C3%A3o_(deploy)_e_atualiza%C3%A7%C3%A3o_de_sites_com_Git.)  - [[Opção 02]]<br>
+
 
 **Comandos do dia a dia**
 
