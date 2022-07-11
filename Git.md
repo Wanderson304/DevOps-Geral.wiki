@@ -23,10 +23,18 @@
 [**Desfazendo coisas com o reset - Git e Github para Iniciantes**](https://www.youtube.com/watch?v=FUOjLcYSj2s&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=12) <br>
 [Git Checkout - troca](https://www.atlassian.com/br/git/tutorials/using-branches/git-checkout) <br>
 
+**Automação**
+
 [Deploy automático com GIT e Netlify](https://tableless.com.br/deploy-automatico-com-git-netlify/?utm_source=tablelessRelatedLink) <br>
 [Automatizando atualização de aplicação com Git](https://rafaelcouto.com.br/automatizando-atualizacao-de-aplicacao-com-git/) - [[Opção 01]] <br>
 [Automatizando a instalação (deploy) e atualização de sites com Git.](https://pt.wikiversity.org/wiki/Automatizando_a_instala%C3%A7%C3%A3o_(deploy)_e_atualiza%C3%A7%C3%A3o_de_sites_com_Git.)  - [[Opção 02]]<br>
 [Deploy Automático com GITHUB ACTIONS em Hospedagem Compartilhada em 12 minutos](https://www.youtube.com/watch?v=3cLbh-k2qKk) - [[Opção 03]] <br>
+
+[Automatizando o deploy com git push (push-to-deploy)](https://www.youtube.com/watch?v=LQ02Evl4i0Y) <br>
+[Configurando deploy em servidor vps usando git.](https://www.youtube.com/watch?v=ll9q019w5IM) <br>
+[Como automatizar o processo de Deploy de sua aplicação do zero](https://www.youtube.com/watch?v=VWDXlVOF4tI) <br>
+[Automatizando o deploy de aplicações com code deploy?](https://www.youtube.com/watch?v=NPxrKvgYVEQ) <br>
+[Como automatizar o deploy de um app React.js hospedado no S3(AWS) usando Github actions?](https://www.youtube.com/watch?v=IaszF5XGmTk) - [[Interesante]] <br>
 
 
 **Comandos do dia a dia**
