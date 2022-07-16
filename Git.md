@@ -25,6 +25,10 @@
 [**Desfazendo coisas com o reset - Git e Github para Iniciantes**](https://www.youtube.com/watch?v=FUOjLcYSj2s&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=12) <br>
 [Git Checkout - troca](https://www.atlassian.com/br/git/tutorials/using-branches/git-checkout) <br>
 
+**erros**
+
+[[Nothing to commit, working tree clean]](https://github.community/t/nothing-to-commit-working-tree-clean/2594) <br>
+
 **Automação**
 
 [Deploy automático com GIT e Netlify](https://tableless.com.br/deploy-automatico-com-git-netlify/?utm_source=tablelessRelatedLink) <br>
