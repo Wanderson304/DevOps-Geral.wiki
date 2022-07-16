@@ -11,6 +11,8 @@
 [Git - O Curso completo: Git, Github e git-flow](https://www.udemy.com/course/curso-completo-de-git/) <br>
 [Git Avançado](https://www.youtube.com/watch?v=cE9ZNkpNoq8) <br>
 
+**Senha de Push/Pute:** teste
+
 **Outros**
 
 [**Como Enviar um Projeto para o GitHub Rápido e Fácil (Tutorial Windows**)](https://www.youtube.com/watch?v=aINs3ouaoJk) <br>
