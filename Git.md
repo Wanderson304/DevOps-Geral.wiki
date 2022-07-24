@@ -41,6 +41,7 @@
 [Como automatizar o processo de Deploy de sua aplicação do zero](https://www.youtube.com/watch?v=VWDXlVOF4tI) <br>
 [Automatizando o deploy de aplicações com code deploy?](https://www.youtube.com/watch?v=NPxrKvgYVEQ) <br>
 [Como automatizar o deploy de um app React.js hospedado no S3(AWS) usando Github actions?](https://www.youtube.com/watch?v=IaszF5XGmTk) - [[Interesante]] <br>
+[**How To Use Visual Studio Code for Remote Development via the Remote-SSH Plugin**](https://www.digitalocean.com/community/tutorials/how-to-use-visual-studio-code-for-remote-development-via-the-remote-ssh-plugin) <br>
 
 
 **Comandos do dia a dia**
