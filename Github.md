@@ -15,8 +15,8 @@ Associado a [Nodejs / Automação](https://github.com/Wanderson304/Dev-NodeJS/wi
 [Montando um pipeline de Implantação com GitHub Actions II](https://www.youtube.com/watch?v=Oe-Yu3YP0YQ&list=PLMFPOLE2cW1w_UaJpo3M-i1NMWroNJISa) <br>
 [GitHub Actions](https://www.youtube.com/playlist?list=PLMFPOLE2cW1xjeew-C-OLrlRM1oUBHpbJ)
 [Github Actions for Node js Projects](https://www.youtube.com/watch?v=grvLgy2qnls) <br>
-[Deploy com Github Actions - Live Code [#001](https://www.youtube.com/hashtag/001)](https://www.youtube.com/watch?v=eThBX2vq_hE) <br>
-[https://github.com/Wanderson304/Dev-NodeJS/wiki/Autentica%C3%A7%C3%A3o](https://www.youtube.com/watch?v=3cLbh-k2qKk) <br>
+[Deploy com Github Actions - Live Code [#001]](https://www.youtube.com/watch?v=eThBX2vq_hE) <br>
+[Deploy Automático com GITHUB ACTIONS em Hospedagem Compartilhada em 12 minutos](https://www.youtube.com/watch?v=3cLbh-k2qKk) <br>
 [Configurando CI em projeto open-source com Github Actions](https://www.youtube.com/watch?v=IPLTUlRFxgo) <br>
 [CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI) <br>
 [Auto Deploy React & Node.js with Github Actions CI/CD](https://www.youtube.com/watch?v=6-RtA6FlbgQ) <br>
