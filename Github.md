@@ -23,4 +23,7 @@ Associado a [Git / Automação](https://github.com/Wanderson304/DevOps-Geral/wik
 
 **Outros**
 
-[????]() <br>
+[Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU&t=132s) <br>
+[Como personalizar o seu perfil no Github II](https://www.youtube.com/watch?v=cRoBt6AZgjc) <br>
+[Como personalizar o seu perfil no Github (Readme) ATUALIZADO 2022](https://www.youtube.com/watch?v=Jx5mf1HSFyA) <br>
+[Personalizando o perfil do GitHub (Readme)](https://www.youtube.com/watch?v=5MM42-j7QzQ) <br>
