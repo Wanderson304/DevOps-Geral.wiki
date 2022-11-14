@@ -28,7 +28,7 @@ Associado a [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <
 [**Desfazendo coisas com o reset - Git e Github para Iniciantes**](https://www.youtube.com/watch?v=FUOjLcYSj2s&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A&index=12) <br>
 [Git Checkout - troca](https://www.atlassian.com/br/git/tutorials/using-branches/git-checkout) <br>
 
-**erros**
+**Erros**
 
 [[Nothing to commit, working tree clean]](https://github.community/t/nothing-to-commit-working-tree-clean/2594) <br>
 
