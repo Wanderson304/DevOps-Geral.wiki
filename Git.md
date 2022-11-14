@@ -30,7 +30,8 @@ Associado a [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <
 
 **Erros**
 
-[[Nothing to commit, working tree clean]](https://github.community/t/nothing-to-commit-working-tree-clean/2594) <br>
+[[Nothing to commit, working tree clean]](https://github.community/t/nothing-to-commit-working-tree-clean/2594) - [[Correção]]<br>
+[[fatal: unable to auto-detect email address]](https://stackoverflow.com/questions/25671785/git-fatal-unable-to-auto-detect-email-address) - [[Correção]] <br> 
 
 **Automação**
 
