@@ -33,6 +33,8 @@ Associado a [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <
 
 [[Nothing to commit, working tree clean]](https://github.community/t/nothing-to-commit-working-tree-clean/2594) - [[Correção]]<br>
 [[fatal: unable to auto-detect email address]](https://stackoverflow.com/questions/25671785/git-fatal-unable-to-auto-detect-email-address) - [[Correção]] <br> 
+[[error: failed to push some refs to]](https://www.freecodecamp.org/news/error-failed-to-push-some-refs-to-how-to-fix-in-git/#:~:text=This%20error%20mainly%20occurs%20when,before%20pushing%20your%20own%20changes.) - [[Correção]] <br>
+[[Outros erros - lista]](https://www.freecodecamp.org/news/error-failed-to-push-some-refs-to-how-to-fix-in-git/#:~:text=This%20error%20mainly%20occurs%20when,before%20pushing%20your%20own%20changes.) - [[Base de erros]] <br>
 
 **Automação**
 
