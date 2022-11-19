@@ -5,6 +5,7 @@
 [Doc github](https://docs.github.com/pt) <br>
 
 Associado a [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <br>
+Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki) <br>
 
 [Git e Github para Iniciantes](https://www.youtube.com/watch?v=IBClN6VpJDw&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A) - **OK**<br>
 [Git e Github na Vida Real](https://www.youtube.com/watch?v=_Why5uCCrXc&list=PLlAbYrWSYTiNqugqFFWWsgONJsmc3eMpg) - Aula 10 - ... <br>
