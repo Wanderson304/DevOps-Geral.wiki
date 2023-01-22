@@ -30,6 +30,7 @@ Associado a [GCP DevOps]() <br>
 
 **Outros**
 
+[**SÉRIES Kubernetes: dicas e truques para o dia a dia**](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=1&t=0s) <br>
 [INICIATIVA KUBERNETES](https://www.youtube.com/watch?v=8cy4xh3XyFg&list=PLZfrXScDmaiPFK2CE6QC-k4AzSCTj9WwY) <br>
 [É por isso que o Kubernetes é utilizado em grandes projetos.](https://www.youtube.com/watch?v=4GIKPOhyQv0) <br>
 [**KIND - DESENVOLVIMENTO LOCAL COM KUBERNETES**](https://www.vivaolinux.com.br/dica/kind-Desenvolvimento-Local-com-Kubernetes) <br>
