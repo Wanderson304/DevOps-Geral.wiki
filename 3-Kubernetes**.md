@@ -35,4 +35,13 @@ Associado a [GCP DevOps]() <br>
 [É por isso que o Kubernetes é utilizado em grandes projetos.](https://www.youtube.com/watch?v=4GIKPOhyQv0) <br>
 [**KIND - DESENVOLVIMENTO LOCAL COM KUBERNETES**](https://www.vivaolinux.com.br/dica/kind-Desenvolvimento-Local-com-Kubernetes) <br>
 
+**Certificação**
+
+_01 - Certified Kubernetes Administrator_
+
+[Curso preparatório: Certificação CKA | Kubernetes](https://www.udemy.com/course/curso-preparatorio-certificacao-cka-kubernetes-v121/) <br>
+[Certified Kubernetes Administrator 2023](https://www.udemy.com/course/certified-kubernetes-administrator/) <br>
+
+
+
 
