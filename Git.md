@@ -18,6 +18,7 @@ Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki) <br>
 
 **Outros**
 
+[Tutorial como criar chave SSH (SSH key) pro gitlab ou github no mac os, windows ou linux](https://viniciuspaes.com/linux/tutorial-criar-chave-ssh-key-gitlab-github-mac-osx-linux-ubuntu/) <br>
 [Como instalar e configurar o GIT no windows](https://www.youtube.com/watch?v=SOxafinthys) <br>
 [**Configurações básica do GIT AQUI // Enviar local para Github**](https://github.com/Wanderson304/java-script-cbf-cursos/wiki/Enviar-Commit) <br>
 [**Como Enviar um Projeto para o GitHub Rápido e Fácil (Tutorial Windows**)](https://www.youtube.com/watch?v=aINs3ouaoJk) <br>
