@@ -27,4 +27,4 @@ Associado a [Git / Automação](https://github.com/Wanderson304/DevOps-Geral/wik
 [Como personalizar o seu perfil no Github II](https://www.youtube.com/watch?v=cRoBt6AZgjc) <br>
 [Como personalizar o seu perfil no Github (Readme) ATUALIZADO 2022](https://www.youtube.com/watch?v=Jx5mf1HSFyA) <br>
 [Personalizando o perfil do GitHub (Readme)](https://www.youtube.com/watch?v=5MM42-j7QzQ) <br>
-[Criando um DevFolio com GitHub Pages](https://www.youtube.com/watch?v=RgL24KAOuzE) <br> - [[TOP]]
+[Criando um DevFolio com GitHub Pages](https://www.youtube.com/watch?v=RgL24KAOuzE) - [[TOP]] <br> 
