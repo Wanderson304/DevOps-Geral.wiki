@@ -11,9 +11,8 @@
 
 [Como criar uma pipeline CI/CD com GitHub Actions](https://www.youtube.com/watch?v=TKwXC5qSjkE) <br>
 [Configurando CI em projeto open-source com Github Actions | Behind the Code #12](https://www.youtube.com/watch?v=IPLTUlRFxgo&t=31s) <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Configurando Git Action para execução automatizada de collection, configurada no Postman.](https://www.youtube.com/watch?v=COPfj91k4U0) <br>
+
 
 
 
