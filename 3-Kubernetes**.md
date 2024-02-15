@@ -1,7 +1,8 @@
 **Kubernetes**
 
 [Doc Kubernetes](https://kubernetes.io/pt-br/docs/home/) <br>
-[Doc Kubernetes Kinds](https://kind.sigs.k8s.io/) <br> <br>
+[Doc Kubernetes Kinds](https://kind.sigs.k8s.io/) <br> 
+[Doc Kubernetes Labs ](https://labs.play-with-k8s.com/)- [[Laboratório On-line de Kubernetes]] <br>
 
 Associado a [Azure DevOps](https://github.com/Wanderson304/Azure-DevOps-/wiki/AKS-(Servi%C3%A7o-de-Kubernetes-do-Azure)) <br>
 Associado a [AWS DevOps](https://github.com/Wanderson304/AWS-DevOps/wiki/0-Forma%C3%A7%C3%A3o) <br>
