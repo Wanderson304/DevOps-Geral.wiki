@@ -3,6 +3,8 @@
 [Doc Kubernetes](https://kubernetes.io/pt-br/docs/home/) <br>
 [Doc Kubernetes Kinds](https://kind.sigs.k8s.io/) <br> <br>
 
+Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/Forma%C3%A7%C3%A3o) <br>
+
 1 - [Intensivo Kubernetes: O mínimo que um dev precisa saber](https://www.youtube.com/watch?v=5unI7VPnASM) - OK <br>
 2.1 - [Hands on: Kubernetes do básico ao Deploy autoescalável](https://www.youtube.com/watch?v=uFgcCL3t_JM) - 01:00:00 <br>
 2.2 - [Kubernetes do Zero a Produção](https://www.youtube.com/watch?v=oxWEVQP5_Rg) <br>
