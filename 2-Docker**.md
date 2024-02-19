@@ -50,9 +50,9 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 - listar networks: _docker network ls_ <br>
 - listar volumes: _docker volume ls_ <br>
 - Listar todos os containers que estão rodando: _docker container ls_ <br>
+- Listar todos os containers Up e parados: _docker ps -a_ <br>
 - Listar todos os containers que estão [[rodando]] ou [[parados]]: _docker container ls -a_ <br>
 - Listar o ID de todos os containers que estão [[rodando]] ou [[parados]]: _docker container ls -aq_
-- Listar todos os containers Up e parados: _docker ps -a_ <br>
 - Listar container que não estão sendo mais usados/parados: _docker container ls -a_ <br>
 - Listar fazer pesquisa por um container especifico: _docker ps -a | grep nginx_ <br>
 - Criar um container no modo iterativo: _docker container run -it ubuntu /bin/bash_  - [[Já inicia dentro do S.O]] <br>
