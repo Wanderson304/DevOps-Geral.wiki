@@ -7,7 +7,6 @@
 [Mensageria com RabbitMQ + Tira dúvidas do curso Full Cycle](https://www.youtube.com/watch?v=Fm6GahJ0DJk) <br>
 [Primeiros passos com Helm](https://www.youtube.com/watch?v=pII5v8nc04E) <br>
 [Como iniciar com Helm no Kubernetes](https://www.youtube.com/watch?v=O1j6s4XU4S0) <br>
-
 [Helm Masterclass: 50 Practical Demos for Kubernetes DevOps](https://www.udemy.com/course/helm-masterclass-50-practical-demos-for-kubernetes-devops/?couponCode=2021PM25) <br>
 
 **Outros**
