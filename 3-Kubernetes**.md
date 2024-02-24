@@ -23,6 +23,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/Forma%C
 11.2 - [Kubernetes: dicas e truques para o dia a dia | 2a edição](https://www.youtube.com/watch?v=c2JpJCiDY1M&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V&index=1) <br>
 11.3 - [Kubernetes: dicas e truques para o dia a dia | 3a edição](https://www.youtube.com/watch?v=AMxa1hBoHbQ) <br>
 11.4 - [Kubernetes: dicas e truques para o dia a dia | 4a edição](https://www.youtube.com/watch?v=uYStK_w2yTc&list=PLAbYWcQD84aPfGZNaf8Pa35eGy_ywcR7V) <br>
+[Kubernetes Completo: Orquestração Docker + Projeto DevOps](https://www.udemy.com/course/kubernetes-power-profissional-formacao-inicial-completa/?couponCode=2021PM25) <br>
 
 **COmandos do dia a dia**
 
