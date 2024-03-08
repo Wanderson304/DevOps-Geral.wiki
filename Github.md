@@ -32,6 +32,8 @@ Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki/Treinam
 
 **Certificações**
 
+[Doc certificações GitHub](https://docs.github.com/pt/get-started/showcase-your-expertise-with-github-certifications/registering-for-a-github-certifications-exam) <br>
+[Pàgina de certificação Official](https://examregistration.github.com/login?ReturnUrl=%2Foverview) <br>
 [Detalhes sobre certicações](https://dev.to/larideoliiveira/certificacoes-do-github-descubra-essa-novidade-e-ja-prepare-seus-estudos-1bae) <br>
 
 [GitHub Fundations ](https://learn.microsoft.com/en-us/collections/o1njfe825p602p) <br>
