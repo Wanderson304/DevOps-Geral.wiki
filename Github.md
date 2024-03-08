@@ -29,3 +29,13 @@ Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki/Treinam
 [Como personalizar o seu perfil no Github (Readme) ATUALIZADO 2022](https://www.youtube.com/watch?v=Jx5mf1HSFyA) <br>
 [Personalizando o perfil do GitHub (Readme)](https://www.youtube.com/watch?v=5MM42-j7QzQ) <br>
 [Criando um DevFolio com GitHub Pages](https://www.youtube.com/watch?v=RgL24KAOuzE) - [[TOP]] <br> 
+
+**Certificações**
+
+[Detalhes sobre certicações](https://dev.to/larideoliiveira/certificacoes-do-github-descubra-essa-novidade-e-ja-prepare-seus-estudos-1bae) <br>
+
+[GitHub Fundations ](https://learn.microsoft.com/en-us/collections/o1njfe825p602p) <br>
+[GitHub Actions](https://learn.microsoft.com/en-us/collections/n5p4a5z7keznp5) <br>
+[GitHub Advanced Security](https://learn.microsoft.com/en-us/collections/rqymc6yw8q5rey) <br>
+[GitHub Admin ](https://dev.to/larideoliiveira/certificacoes-do-github-descubra-essa-novidade-e-ja-prepare-seus-estudos-1bae) <br>
+
