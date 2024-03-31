@@ -26,6 +26,7 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 
 **Outros**
 
+[Docker - Como instala-lo, baixar imagens, inicializar contêineres, criar banco de dados e volumes](https://www.dio.me/articles/docker-como-instala-lo-baixar-imagens-inicializar-conteineres-criar-banco-de-dados-e-volumes) <br>
 [Comandos básicos](https://medium.com/xp-inc/principais-comandos-docker-f9b02e6944cd) <br>
 [Comandos mais utilizados no Docker](https://woliveiras.com.br/posts/comandos-mais-utilizados-no-docker/) <br>
 [Docker - Dica Rápida: conectando a um container em execução](https://renatogroffe.medium.com/docker-dica-r%C3%A1pida-conectando-a-um-container-em-execu%C3%A7%C3%A3o-5648e5a90161) <br>
