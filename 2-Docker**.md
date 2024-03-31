@@ -59,6 +59,7 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 - Listar fazer pesquisa por um container especifico: _docker ps -a | grep nginx_ <br>
 - Criar um container no modo iterativo: _docker container run -it ubuntu /bin/bash_  - [[Já inicia dentro do S.O]] <br>
 - Iniciar um container: _docker run -it -d nome_do_container_ // [[ -it e -d roda em segundo plano e não ficamos preso no container. Pode resumer assim -dit ]] <br>
+- Iniciar um container no modo shell (acessar o container): docker start -ai [[Id_container]]
 - Iniciar um container e depois matar: _docker run --rm -it nome_do_container_ // [[ --it mata o conteiner depois que ele realizar seu proposito ]] <br>
 - Rodar um container definindo o nome e hostname: _docker container run -dit --name debian1 --hostname c1 debian_
 - Rodar um container super Mário: docker container run -it -p 8080:8080 pengbai/docker-supermario <br>
