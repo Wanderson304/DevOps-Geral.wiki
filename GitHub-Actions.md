@@ -1,7 +1,7 @@
 **GitHub Actions**
 
 [Doc GitHub Actions](https://docs.github.com/pt/actions) <br>
-[Guides for GitHub Actions](https://docs.github.com/en/actions/guides) <br>
+[Doc Guides for GitHub Actions](https://docs.github.com/en/actions/guides) <br>
 
 [Aprenda en 30 minutos: GitHub Actions](https://www.youtube.com/watch?v=vRu9eswr5OE) <br>
 [CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI&t=17s) <br>
