@@ -4,6 +4,7 @@
 
 Associado a [Git / Automação](https://github.com/Wanderson304/DevOps-Geral/wiki/Git) <br>
 Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki/Treinamentos) <br>
+Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/GitHub-Actions) <br>
 
 [Primeiros Passos GitHub 2021](https://www.youtube.com/playlist?list=PLMFPOLE2cW1xv0NnwlfV0LwuzWy5BME4a)<br>
 [Curso GitHub](https://www.youtube.com/watch?v=OEKIgtNxESs&list=PLMFPOLE2cW1yu-FfYiGElIrDqQfKmZGLM)<br>
