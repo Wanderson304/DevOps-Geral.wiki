@@ -5,3 +5,4 @@
 [The Ultimate CICD Corporate DevOps Pipeline Project | Real-Time DevOps Project](https://www.youtube.com/watch?v=NnkUGzaqqOc&t=5021s) <br>
 [DevOps Project 2024- CI/CD with Jenkins helm on AKS & EKS](https://www.udemy.com/course/production-ready-kubernetes-setup-for-cicd-devops-project/?couponCode=2021PM25) <br>
 [Kubernetes Hands-On - Deploy Microservices to the AWS Cloud](https://www.udemy.com/course/kubernetes-microservices/?couponCode=2021PM25) <br>
+[Virtual TechBo](https://www.youtube.com/@VirtualTechBox/playlists) - [[Canal Youtube com vários projetos]] <br>
