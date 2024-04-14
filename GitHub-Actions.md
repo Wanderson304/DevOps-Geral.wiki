@@ -3,8 +3,8 @@
 [Doc GitHub Actions](https://docs.github.com/pt/actions) <br>
 [Doc Guides for GitHub Actions](https://docs.github.com/en/actions/guides) <br>
 
-[Aprenda en 30 minutos: GitHub Actions](https://www.youtube.com/watch?v=vRu9eswr5OE) <br>
-[CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI&t=17s) <br>
+[Aprenda en 30 minutos: GitHub Actions](https://www.youtube.com/watch?v=vRu9eswr5OE) - OK<br>
+[CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI&t=17s) - ... <br>
 [Tudo sobre GitHub Actions | GitHub Mão na Massa](https://www.youtube.com/watch?v=lcuobWOP40Y) <br>
 [Github Actions do Zero e na Prática](https://www.youtube.com/watch?v=MIVx1qniNKY) <br>
 [Criando um Workflow AUTOMATIZADO de CI com o Github Actions](https://www.youtube.com/watch?v=F51HlrEeedw) <br>
