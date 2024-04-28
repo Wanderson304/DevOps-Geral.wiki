@@ -4,7 +4,7 @@
 [Doc Guides for GitHub Actions](https://docs.github.com/en/actions/guides) <br>
 
 [Aprenda en 30 minutos: GitHub Actions](https://www.youtube.com/watch?v=vRu9eswr5OE) - OK<br>
-[CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI&t=17s) - 00:20:00 <br>
+[CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI&t=17s) - 00:50:00 <br>
 [GitHub Actions: Como gerenciar ambientes da forma certa](https://www.youtube.com/watch?v=wQDHdJQPujg) <br>
 
 [CRIANDO PIPELINE CI/CD do ZERO no GITHUB ACTIONS w/](https://www.youtube.com/watch?v=SUBtNBWeiaE) <br>
