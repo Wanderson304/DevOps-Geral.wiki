@@ -8,8 +8,8 @@ Associado a [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <
 Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki) <br>
 Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/GitHub-Actions) <br>
 
-[Git e Github para Iniciantes](https://www.youtube.com/watch?v=IBClN6VpJDw&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A) - **OK**<br>
-[Git e Github na Vida Real](https://www.youtube.com/watch?v=_Why5uCCrXc&list=PLlAbYrWSYTiNqugqFFWWsgONJsmc3eMpg) - ... <br>
+[Git e Github para Iniciantes](https://www.youtube.com/watch?v=IBClN6VpJDw&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A) - ... <br>
+[Git e Github na Vida Real](https://www.youtube.com/watch?v=_Why5uCCrXc&list=PLlAbYrWSYTiNqugqFFWWsgONJsmc3eMpg) - <br>
 [Curso de Git e GitHub](https://www.youtube.com/watch?v=xEKo29OWILE&list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA) <br>
 [CURSO COMPLETO DE GIT (2 HORAS E 30 MINUTOS)](https://www.youtube.com/watch?v=OuOb1_qADBQ) <br>
 [Git - O Curso completo: Git, Github e git-flow](https://www.udemy.com/course/curso-completo-de-git/) <br>
