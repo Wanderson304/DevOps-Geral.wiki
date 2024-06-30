@@ -14,7 +14,6 @@
 2 - [Seus primeiros passos no universo DevOps + Docker](https://www.youtube.com/watch?v=GqWL46dIvac&list=RDCMUCUy0NlW6WlVFj8V3xhXegYQ&start_radio=1&rv=GqWL46dIvac&t=5502) - OK // [[O lab estar na VM SRV-UBUNTU-SERVER - TOP]]<br>
 3.0 - [O mínimo de Docker pro profissional DevOps ](https://www.youtube.com/watch?v=n2UQ-HtfM0g) - OK // [[Base de projeto]] <br>
 3.1 - [Introdução ao docker](https://www.youtube.com/watch?v=ScmgXebitlQ&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT) - [[BASE]] - OK<br>
-3.1 - [Aplicações Escaláveis na Prática (Infraestrutura)](https://www.youtube.com/watch?v=kHBRtiT6Qpw&list=PLXzx948cNtr9_r4bXEWL-gd2nIwqsjiod&index=1) - [[Maratonar]] - ... <br>
 
 3.2 - [Docker do Zero a Produção](https://www.youtube.com/watch?v=62jN36WLBLk) - OK<br>
 4 - [Docker DCA - Curso](https://www.youtube.com/playlist?list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) - Aula 04 - 02:16:20 <br>
