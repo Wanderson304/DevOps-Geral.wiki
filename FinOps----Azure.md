@@ -1,6 +1,7 @@
 **FinOps - Azure**
 
 [Guia Azure FinOps](https://techcommunity.microsoft.com/t5/fasttrack-for-azure/the-azure-finops-guide/ba-p/3704132) <br> 
+[Assessments](https://learn.microsoft.com/en-us/assessments/) - [[varredura em ambiente]] <br>
 
 [FinOps Azure: otimizar para inovar](https://www.youtube.com/watch?v=sZqY17amL-w) <br>
 [Gerenciamento de custos no Azure - FinOps, planejamento, boas práticas](https://www.youtube.com/watch?v=Wm9AwfWfM6Y&list=PLgBAHVu7jSqAEw6-2XjJL9SZeER9F-q29) <br>
