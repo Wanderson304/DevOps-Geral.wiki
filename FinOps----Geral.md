@@ -8,3 +8,8 @@ Associado a [FinOps GCP]() <br>
 
 [???]() <br>
 [???]() <br>
+
+**Certificações FinOps**
+
+[??]() <br>
+[??]() <br>
