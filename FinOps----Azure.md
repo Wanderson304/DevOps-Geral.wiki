@@ -10,3 +10,7 @@
 
 Associado a [Cloud8](https://github.com/Wanderson304/Cloud8/wiki/Treinamentos) <br>
 Associado a [Gerenciamento de Custos do Azure](https://github.com/Wanderson304/Azure-Geral/wiki/0.0-Gerenciamento-de-Custos-do-Azure) <br>
+
+**Certificação FinOps**
+
+[??]() ,br>
