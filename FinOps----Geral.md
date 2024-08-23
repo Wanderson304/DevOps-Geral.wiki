@@ -18,6 +18,6 @@ Associado a [FinOps GCP]() <br>
 [??]() <br>
 [??]() <br>
 
-*Outros**
+**Outros**
 
 Tabela periódica [DevOps](https://blog.4linux.com.br/ferramentas-devops/) <br>
