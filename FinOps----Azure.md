@@ -1,1 +1,0 @@
-[Home](https://github.com/Wanderson304/Azure-DevOps/wiki/FinOps) <br>
