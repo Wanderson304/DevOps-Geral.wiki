@@ -14,6 +14,7 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [CURSO COMPLETO DE GIT (2 HORAS E 30 MINUTOS)](https://www.youtube.com/watch?v=OuOb1_qADBQ) <br>
 [Git - O Curso completo: Git, Github e git-flow](https://www.udemy.com/course/curso-completo-de-git/) <br>
 [Git Avançado](https://www.youtube.com/watch?v=cE9ZNkpNoq8) <br>
+[Git/Github na PRATICA - Não passe vergonha com sua equipe de desenvolvimento](https://www.youtube.com/watch?v=BKvojfNszIk) <br>
 
 **Senha de Push/Pute:** teste
 
