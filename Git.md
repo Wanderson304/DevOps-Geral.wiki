@@ -15,6 +15,7 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [Git - O Curso completo: Git, Github e git-flow](https://www.udemy.com/course/curso-completo-de-git/) <br>
 [Git Avançado](https://www.youtube.com/watch?v=cE9ZNkpNoq8) <br>
 [Git/Github na PRATICA - Não passe vergonha com sua equipe de desenvolvimento](https://www.youtube.com/watch?v=BKvojfNszIk) <br>
+[Git e GitHub para analistas e engenheiros de dados com Fabric](https://www.youtube.com/watch?v=wFimCGpndOc) <br>
 
 **Senha de Push/Pute:** teste
 
