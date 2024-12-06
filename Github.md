@@ -1,6 +1,7 @@
 **Github**
 
-[Doc Github](https://docs.github.com/en) <br>
+[Doc Github - Geral](https://docs.github.com/en) <br>
+[Doc GitHub - Técnica](https://docs.github.com/pt/get-started/start-your-journey/about-github-and-git) <br>
 [Doc Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) <br>
 
 Associado a [Git / Automação](https://github.com/Wanderson304/DevOps-Geral/wiki/Git) <br>
