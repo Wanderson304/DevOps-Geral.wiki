@@ -25,6 +25,10 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI) <br>
 [Auto Deploy React & Node.js with Github Actions CI/CD](https://www.youtube.com/watch?v=6-RtA6FlbgQ) <br>
 
+**Markdown**
+
+[How to add color to GitHub's README.md file](https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file)
+
 **Outros**
 
 [Como personalizar o seu perfil no Github (Readme)](https://www.youtube.com/watch?v=TsaLQAetPLU&t=132s) <br>
