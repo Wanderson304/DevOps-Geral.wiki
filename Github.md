@@ -2,7 +2,6 @@
 
 [Doc Github - Geral](https://docs.github.com/en) <br>
 [Doc GitHub - Técnica](https://docs.github.com/pt/get-started/start-your-journey/about-github-and-git) <br>
-[Doc Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) <br>
 
 Associado a [Git / Automação](https://github.com/Wanderson304/DevOps-Geral/wiki/Git) <br>
 Associado a [DevOps-Git](https://github.com/Wanderson304/DevOps-Git/wiki/Treinamentos) <br>
@@ -26,8 +25,12 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [Auto Deploy React & Node.js with Github Actions CI/CD](https://www.youtube.com/watch?v=6-RtA6FlbgQ) <br>
 
 **Markdown**
+[Doc Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) <br>
 
 [How to add color to GitHub's README.md file](https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file)
+[[How to draw checkbox or tick mark in GitHub Markdown table?](https://stackoverflow.com/questions/47344571/how-to-draw-checkbox-or-tick-mark-in-github-markdown-table)](https://stackoverflow.com/questions/47344571/how-to-draw-checkbox-or-tick-mark-in-github-markdown-table) <br>
+[rxaviers](https://gist.github.com/rxaviers)/[gist:7360908](https://gist.github.com/rxaviers/7360908) <br>
+
 
 **Outros**
 
