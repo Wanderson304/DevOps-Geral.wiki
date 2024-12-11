@@ -27,9 +27,10 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 **Markdown**
 [Doc Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) <br>
 
-[How to add color to GitHub's README.md file](https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file)
-[[How to draw checkbox or tick mark in GitHub Markdown table?](https://stackoverflow.com/questions/47344571/how-to-draw-checkbox-or-tick-mark-in-github-markdown-table)](https://stackoverflow.com/questions/47344571/how-to-draw-checkbox-or-tick-mark-in-github-markdown-table) <br>
+[How to add color to GitHub's README.md file](https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file)  <br>
+[Colored text to markdown](https://github.com/orgs/community/discussions/31570) <br>
 [rxaviers](https://gist.github.com/rxaviers)/[gist:7360908](https://gist.github.com/rxaviers/7360908) <br>
+[GitHub-Dark](https://github.com/StylishThemes/GitHub-Dark) <br>
 
 
 **Outros**
