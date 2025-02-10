@@ -16,7 +16,6 @@
 3.1 - [Introdução ao docker](https://www.youtube.com/watch?v=ScmgXebitlQ&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT) - [[BASE]] - Aula 02 - 03:35 <br>
 
 3.2 - [Docker do Zero a Produção](https://www.youtube.com/watch?v=62jN36WLBLk) - OK<br>
-4 - [Docker DCA - Curso](https://www.youtube.com/playlist?list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) - Aula 03 - 00:25:00 <br>
 5 - [Docker: Compreendendo e utilizando !](https://www.udemy.com/course/docker-compreendendo-e-utilizando/)<br>
 6 - [Docker para Sysadmins e Developers](https://www.udemy.com/course/docker-para-sysadmins-e-developers/) <br>
 7 - [Docker para DEV e Administradores de Redes](https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/?gclid=CjwKCAiAhKycBhAQEiwAgf19ese_3Lff5m2Vt3SylKas1LZL_MoOUHhT1TXCEeZ-bKeqWfJFsZvVnxoC-zQQAvD_BwE) <br>
