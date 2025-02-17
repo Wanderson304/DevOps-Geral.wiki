@@ -25,6 +25,7 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 
 **Outros**
 
+[Um guia para iniciantes em Docker — como criar sua primeira aplicação com o Docker](https://www.freecodecamp.org/portuguese/news/um-guia-para-iniciantes-em-docker-como-criar-sua-primeira-aplicacao-com-o-docker/) <br>
 [Docker - Como instala-lo, baixar imagens, inicializar contêineres, criar banco de dados e volumes](https://www.dio.me/articles/docker-como-instala-lo-baixar-imagens-inicializar-conteineres-criar-banco-de-dados-e-volumes) <br>
 [Comandos básicos](https://medium.com/xp-inc/principais-comandos-docker-f9b02e6944cd) <br>
 [Comandos mais utilizados no Docker](https://woliveiras.com.br/posts/comandos-mais-utilizados-no-docker/) <br>
