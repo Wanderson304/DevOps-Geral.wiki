@@ -65,7 +65,7 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 - Rodar um container super Mário: docker container run -it -p 8080:8080 pengbai/docker-supermario <br>
 - Rodar um container: _docker start [id_do_container]_ <br>
 - Rodar um container em execução com segundo plano: _docker container run -d [ Nome da imagem]_ - [[Fica rodando]] <br>
-- Rodar um comando dentro de um container sem precisar etsar dentro dele: _docker container exec [nome_do_conteiner] [comando_linux] <br>
+- Rodar um comando dentro de um container sem precisar etsar dentro dele: docker container exec [nome_do_conteiner] [comando_linux] <br>
 - [[Iniciar]] um container: _docker start [id_do_container]_ <br>
 - [[Iniciar um container]] em modo interativo: docker start -ai [ID_CONTAINER]] - [[Acessar o sistema do container]] <br>
 - [[Iniciar todos os containers]] do servidor: [[docker container start  $(docker container ls -aq)]] <br>
