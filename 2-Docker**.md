@@ -105,6 +105,7 @@ _docker image ls | egrep "REPOSITORY|[nome_do_repositorio_local]"
   
 **Projetos**
 
+[Projeto PHP e MySQL](https://www.youtube.com/watch?v=gZRMWIX2P-I&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=7) <br>
 [CRIANDO UM CLUSTER DOCKER EM ALTA DISPONIBILIDADE](https://www.youtube.com/watch?v=KcchpghyrMQ&t=21s) <br>
 [Como rodar MySQL com Docker?](https://www.youtube.com/watch?v=S9BbUxmFaQI) <br>
 [MySQL no Docker para desenvolvedores](https://www.youtube.com/watch?v=NB90MurXiQo&t=13s) <br>
