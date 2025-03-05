@@ -12,3 +12,5 @@
 [Como implementar GitOps com ArgoCD na prática](https://www.youtube.com/watch?v=Sl96nxgWO6U) <br>
 [Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE) <br>
 [GitOps e ArgoCD | Abertura de Matriculas DevOps Pro](https://www.youtube.com/watch?v=sE6PYRLcDBM) <br>
+
+Veja cursos na Udemy ...
