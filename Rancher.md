@@ -1,6 +1,8 @@
 **Rancher**
 
-Gerenciador de containers ...
+Gerenciador de containers.
+
+Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
 [Como gerenciar Kubernetes com Rancher](https://www.youtube.com/watch?v=Zn6ujbEKlaQ) <br>
 [Rancher 1.6 + Gitlab CI - Aula 01](https://www.youtube.com/watch?v=QSOz7q06BK4&list=PLy5T05I_eQYPsSl9v0iPtwUDZVM9ggWPL) <br>
