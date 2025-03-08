@@ -1,5 +1,5 @@
 **Portainer**
 
-Orquestrar containers, volumes e Docker <br>
+Orquestrar containers, volumes, Docker e kubernetes <br>
 
 Domine esse recurso. 
