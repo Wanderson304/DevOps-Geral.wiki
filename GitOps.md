@@ -1,5 +1,7 @@
 **GitOps**
 
+[[Obs:]] Não é uma ferramenta é uma metodologia que usa ferramentas de entrega e controle de código como Git e ArgoCD
+
 [GitOps: O Futuro da automação de infraestrutura](https://medium.com/natura-infra-e-devops/gitops-operacao-via-git-push-pull-f1e368d979d2) <br>
 [GitOps - Operations by Pull Request [B] - Alexis Richardson, Weaveworks & William Denniss, Google](https://www.youtube.com/watch?v=BSqE2RqctNs) <br>
 [GitOps: o que é?](https://www.alura.com.br/artigos/o-que-e-git-ops) <br>
