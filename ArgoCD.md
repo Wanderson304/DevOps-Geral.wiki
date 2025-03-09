@@ -22,6 +22,7 @@
 **Instalação**
 
 [Como implantar no Kubernetes usando Argo CD e GitOps](https://www.digitalocean.com/community/tutorials/how-to-deploy-to-kubernetes-using-argo-cd-and-gitops) <br>
+[Como instalar e usar o Homebrew no Linux](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-homebrew-on-linux) <br>
 
 **Erros cronológicos**
 
