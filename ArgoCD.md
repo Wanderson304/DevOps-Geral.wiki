@@ -22,3 +22,9 @@
 **Instalação**
 
 [Como implantar no Kubernetes usando Argo CD e GitOps](https://www.digitalocean.com/community/tutorials/how-to-deploy-to-kubernetes-using-argo-cd-and-gitops) <br>
+
+**Erros cronológicos**
+
+[[Error:]] [Usar o Argo-cd CLI para efetuar login retorna erro](https://github.com/argoproj/argo-cd/issues/8613) <br>
+Resolve executando o comando abaixo: <br>
+- kubectl -n argocd port-forward --address='0.0.0.0' service/argocd-server 8080:80
