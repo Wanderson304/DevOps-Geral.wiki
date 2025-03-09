@@ -21,4 +21,4 @@
 
 **Instalação**
 
-[]() <br>
+[Como implantar no Kubernetes usando Argo CD e GitOps](https://www.digitalocean.com/community/tutorials/how-to-deploy-to-kubernetes-using-argo-cd-and-gitops) <br>
