@@ -3,6 +3,8 @@
 [Site](https://opentelemetry.io/) <br>
 [Doc Geral](https://opentelemetry.io/docs/) <br>
 
+Associado a [GSTI Monitoramento](https://github.com/Wanderson304/GSTI-Monitoramento/wiki/1.2-%E2%80%90-Observabilidade)
+
 [OpenTelemetry: Tudo o que você precisa saber para trabalhar com Observabilidade](https://www.youtube.com/watch?v=tKfummynBbg) <br>
 [Observabilidade e Open Telemetry na Prática](https://www.youtube.com/watch?v=Y0gNpjHwx2M&t=16s) <br>
 [Introdução ao OpenTelemetry](https://www.youtube.com/watch?v=FBPKCoOp7Ss) <br>
