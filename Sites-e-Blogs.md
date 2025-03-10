@@ -3,3 +3,4 @@
 [DevOps Shack](https://www.youtube.com/@devopsshack) - Canal Youtube <br>
 [Virtual TechBox](https://www.youtube.com/@VirtualTechBox) - Canal Youtube <br>
 [Virtual TechBo](https://www.youtube.com/@VirtualTechBox/playlists) - [[Canal Youtube com vários projetos]] <br>
+[LinuxTips](https://www.youtube.com/@LinuxTips) <br>
