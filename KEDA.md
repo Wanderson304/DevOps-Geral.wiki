@@ -2,6 +2,7 @@
 
 [Site](https://keda.sh/) <br>
 [Doc Geral](https://keda.sh/docs/2.8/)<br>
+[Doc Arquitetura](https://keda.sh/docs/2.12/concepts/#architecture) <br>
 
 [Como escalar no Kubernetes com KEDA](https://www.youtube.com/watch?v=Q0joFNnlXy4) <br>
 [Kubernetes e KEDA: Escalabilidade orientada a eventos](https://www.youtube.com/watch?v=vNSzfZTVaCo) <br>
