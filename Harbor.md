@@ -1,6 +1,6 @@
 **Harbor**
 
-Usado para registro de imagem Docker
+Usado para registro de imagem Docker/Kubernetes
 
 [Doc Harbor](https://goharbor.io/docs/2.12.0/) <br>
 
