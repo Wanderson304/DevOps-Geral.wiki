@@ -31,6 +31,12 @@ Resolve executando o comando abaixo: <br>
 O erro pode ocorrer se vocês estiver tentando usar o port-forward para porta 443, sem tem certificado instalado <br>
 - kubectl -n argocd port-forward --address='0.0.0.0' service/argocd-server 8080:80
 
+**Projetos**
+
+[????]() <br>
+[????]() <br>
+
+
 **Outros**
 
 [ArgoCD? A Practical Tutorial With Kubernetes](https://spacelift.io/blog/argocd) <br>
