@@ -7,4 +7,13 @@
 [Kubernetes e KEDA: Escalabilidade orientada a eventos](https://www.youtube.com/watch?v=vNSzfZTVaCo) <br>
 [Learn KEDA (Kubernetes Event-driven Autoscaling)](https://www.udemy.com/course/learn-keda-kubernetes-event-driven-autoscaling/?srsltid=AfmBOoqZbqt58pLz2-qoLw-1F2q1FEJJ-oOEfqGTXk3E-spDvAfO98Rg&couponCode=ST17MT31325G3) <br>
 
+**Outros**
+
+[????]() <br>
+[????]() <br>
+
+
+![image](https://github.com/user-attachments/assets/977deb97-78ec-4ee3-b64a-e562f2ec59d2) <br>
+Arquitetura [Saiba mais](https://keda.sh/docs/2.12/concepts/#architecture)
+
 
