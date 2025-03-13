@@ -10,7 +10,7 @@
 
 **Outros**
 
-[????]() <br>
+[Lista de Scalers](https://keda.sh/docs/2.12/scalers/) <br>
 [????]() <br>
 
 
