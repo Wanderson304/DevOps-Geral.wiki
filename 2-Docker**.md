@@ -13,7 +13,7 @@
 1 - [TUDO O QUE VOCÊ PRECISA SABER SOBRE DOCKER EM 2022](https://www.youtube.com/watch?v=MeFyp4VnNx0) - **OK** <br>
 2 - [Seus primeiros passos no universo DevOps + Docker](https://www.youtube.com/watch?v=GqWL46dIvac&list=RDCMUCUy0NlW6WlVFj8V3xhXegYQ&start_radio=1&rv=GqWL46dIvac&t=5502) - OK <br>
 3.0 - [O mínimo de Docker pro profissional DevOps ](https://www.youtube.com/watch?v=n2UQ-HtfM0g) - [[Base]] - OK<br>
-3.1 - [Introdução ao docker](https://www.youtube.com/watch?v=ScmgXebitlQ&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT) - [[BASE]] - Aula 09 - ... <br>
+3.1 - [Introdução ao docker](https://www.youtube.com/watch?v=ScmgXebitlQ&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT) - [[BASE]] - Aula 15 - ... <br>
 
 3.2 - [Docker DCA](https://www.youtube.com/watch?v=U-GGoWq26C4&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) - Aula - 02 - 02:00:00<br>
 3.2 - [Docker do Zero a Produção](https://www.youtube.com/watch?v=62jN36WLBLk) - OK<br>
