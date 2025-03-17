@@ -33,8 +33,13 @@ O erro pode ocorrer se vocês estiver tentando usar o port-forward para porta 44
 
 **Projetos**
 
+[????](https://argoproj.github.io/trainings/) <br>
 [????]() <br>
-[????]() <br>
+
+**Certificações**
+
+_Certified Argo Project Associate_ <br>
+[Detalhes da certificação](https://training.linuxfoundation.org/certification/certified-argo-project-associate-capa/) <br>
 
 
 **Outros**
