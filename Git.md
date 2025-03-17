@@ -17,6 +17,8 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [Git/Github na PRATICA - Não passe vergonha com sua equipe de desenvolvimento](https://www.youtube.com/watch?v=BKvojfNszIk) <br>
 [Git e GitHub para analistas e engenheiros de dados com Fabric](https://www.youtube.com/watch?v=wFimCGpndOc) <br>
 
+Faça a certificação GitHub **Fundations**
+
 Siga para [Github](https://github.com/Wanderson304/DevOps-Geral/wiki/Github) <br>
 
 **Outros**
