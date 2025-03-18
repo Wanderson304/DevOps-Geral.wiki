@@ -1,6 +1,9 @@
 **Rancher**
 
-Gerenciador de containers.
+Gerenciador de Cluster.
+
+[Site](https://www.rancher.com/) <br>
+[Doc geral](https://ranchermanager.docs.rancher.com/) <br>
 
 Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 
