@@ -26,6 +26,9 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 
 **Outros**
 
+[Perdemos 17 anos por não entender redes Docker](https://gago.io/blog/docker-network-faq/) <br>
+[https://gago.io/blog/ddt-forcar-ips-nos-containers-docker/](https://gago.io/blog/ddt-forcar-ips-nos-containers-docker/) <br>
+
 [Um guia para iniciantes em Docker — como criar sua primeira aplicação com o Docker](https://www.freecodecamp.org/portuguese/news/um-guia-para-iniciantes-em-docker-como-criar-sua-primeira-aplicacao-com-o-docker/) <br>
 [Docker - Como instala-lo, baixar imagens, inicializar contêineres, criar banco de dados e volumes](https://www.dio.me/articles/docker-como-instala-lo-baixar-imagens-inicializar-conteineres-criar-banco-de-dados-e-volumes) <br>
 [Comandos básicos](https://medium.com/xp-inc/principais-comandos-docker-f9b02e6944cd) <br>
@@ -44,9 +47,3 @@ Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1
 [CONFIGURANDO O NGINX COMO PROXY REVERSO NO DOCKER](https://conzatech.com/configurando-o-nginx-como-proxy-reverso-no-docker/) <br>
 [Como Provisionar e Gerenciar Hosts Remotos do Docker com Docker Machine no Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/como-provisionar-e-gerenciar-hosts-remotos-do-docker-com-docker-machine-no-ubuntu-18-04-pt) <br>
 [Docker – Gerenciamento avançado de recursos](https://www.linuxnaweb.com/docker-gerenciamento-avancado-de-recursos/) <br>
-
-
-  
-
-
-
