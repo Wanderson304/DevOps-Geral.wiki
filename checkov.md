@@ -2,5 +2,5 @@
 
 [Site](https://www.checkov.io/) <br>
 
-Testar código de do terraforma.
+Analisar código de terraform antes da implantação.
 
