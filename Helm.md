@@ -5,6 +5,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [O que é o Helm?](https://www.redhat.com/pt-br/topics/devops/what-is-helm) <br>
 [O que é o Helm? Veja como executar e configurar aplicações no Kubernetes com Helm Charts.](https://www.youtube.com/watch?v=qqkLzFCyf2s) <br>
 [Kubernetes + Helm: primeiros passos e como criar um ambiente do Apache Kafka](https://renatogroffe.medium.com/kubernetes-helm-primeiros-passos-e-como-criar-um-ambiente-do-apache-kafka-f4534cd35e52) <br>
+[Aprenda como Criar e Configurar Helm Charts Personalizados no Kubernetes](https://www.youtube.com/watch?v=NLz027OCkIU) <br>
 
 [Mensageria com RabbitMQ + Tira dúvidas do curso Full Cycle](https://www.youtube.com/watch?v=Fm6GahJ0DJk) <br>
 [Primeiros passos com Helm](https://www.youtube.com/watch?v=pII5v8nc04E) <br>
