@@ -11,6 +11,7 @@ Associado a [Kubernetes](https://github.com/Wanderson304/Kubernetes/wiki/00-%E2%
 [Primeiros passos com Helm](https://www.youtube.com/watch?v=pII5v8nc04E) <br>
 [Como iniciar com Helm no Kubernetes](https://www.youtube.com/watch?v=O1j6s4XU4S0) <br>
 [Helm Masterclass: 50 Practical Demos for Kubernetes DevOps](https://www.udemy.com/course/helm-masterclass-50-practical-demos-for-kubernetes-devops/?couponCode=2021PM25) <br>
+[Descomplicando o Helm](https://linuxtips.io/treinamento/descomplicando-o-helm/) <br>
 
 **Outros**
 
