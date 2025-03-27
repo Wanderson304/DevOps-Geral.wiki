@@ -10,6 +10,10 @@
 [K9s + Kubernetes: gerenciando e monitorando em tempo real seus Pods, Containers e Deployments](https://www.youtube.com/watch?v=ioVibVB_9Lw) <br>
 [Use K9s para gerenciar seu cluster Kubernetes - Passo a passo | DevOps](https://www.youtube.com/watch?v=UgMU0XRY5D4) <br>
 
+**Instalção**
+
+[k9s on Red Hat Enterprise Linux](https://snapcraft.io/install/k9s/rhel)  <br>
+
 **Outros**
 
 [????() <br>
