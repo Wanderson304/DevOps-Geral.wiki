@@ -14,3 +14,6 @@
 [O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM&t=43s) <br>
 [Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE&t=83s) <br>
 
+**Certificações**
+
+[CGOA: Certified GitOps Associate](https://training.linuxfoundation.org/certification/certified-gitops-associate-cgoa/) <br>
