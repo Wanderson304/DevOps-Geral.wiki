@@ -4,9 +4,8 @@
 
 [GitOps: O Futuro da automação de infraestrutura](https://medium.com/natura-infra-e-devops/gitops-operacao-via-git-push-pull-f1e368d979d2) - OK <br>
 [GitOps - Operations by Pull Request [B] - Alexis Richardson, Weaveworks & William Denniss, Google](https://www.youtube.com/watch?v=BSqE2RqctNs) - OK <br>
-[GitOps: o que é?](https://www.alura.com.br/artigos/o-que-e-git-ops) - ... <br>
-
-[O GitOps é a próxima grande novidade no DevOps?](https://www.atlassian.com/br/git/tutorials/gitops#:~:text=O%20que%20%C3%A9%20GitOps%3F,sistema%20de%20controle%20de%20origem.) <br>
+[GitOps: o que é?](https://www.alura.com.br/artigos/o-que-e-git-ops) - OK <br>
+[O GitOps é a próxima grande novidade no DevOps?](https://www.atlassian.com/br/git/tutorials/gitops#:~:text=O%20que%20%C3%A9%20GitOps%3F,sistema%20de%20controle%20de%20origem.) - ... <br>
 
 [O que é GitOps?](https://fullcycle.com.br/o-que-e-gitops/) <br>
 [O que é GitOps ?](https://www.youtube.com/watch?v=aoHNvFY_o18) <br>
