@@ -24,6 +24,10 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 [CI e CD utilizando Github Actions e Kubernetes](https://www.youtube.com/watch?v=kfCe8TmOmxI) <br>
 [Auto Deploy React & Node.js with Github Actions CI/CD](https://www.youtube.com/watch?v=6-RtA6FlbgQ) <br>
 
+[Git Avançado: Comandos Poderosos Além do Básico](https://kinsta.com/pt/blog/git-avancado/) <br>
+[Git Completo: Do Básico ao Avançado](https://www.udemy.com/course/git-completo-do-basico-ao-avancado/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958707_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gbraid=0AAAAADROdO0eOVLNMjKPLr6u3kDONAwwi&gclid=CjwKCAjw-qi_BhBxEiwAkxvbkCWZl8O9fDoDBVCRaYKAOeovEonTbbSzCfaaKdxYRa0NtSvbr1wmthoCDOQQAvD_BwE&couponCode=2021PM25) <br>
+[Git - O Curso completo: Git, Github e git-flow](https://www.udemy.com/course/curso-completo-de-git/?srsltid=AfmBOor8IM1IlGdgO69Ge1poD00nHpN8Gjh2oKtI2d3unJjGcWibsrIp&couponCode=2021PM25) <br>
+
 **Markdown**
 [Doc Markdown](https://docs.github.com/pt/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github) <br>
 
