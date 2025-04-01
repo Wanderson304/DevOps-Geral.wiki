@@ -10,8 +10,8 @@
 [GitOps: o que é?](https://www.alura.com.br/artigos/o-que-e-git-ops) - OK <br>
 [O GitOps é a próxima grande novidade no DevOps?](https://www.atlassian.com/br/git/tutorials/gitops#:~:text=O%20que%20%C3%A9%20GitOps%3F,sistema%20de%20controle%20de%20origem.) - OK <br>
 
-[O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM&t=43s) - ... <br>
-[Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE&t=83s) - ... <br>
+[O que é GitOps? - I](https://fullcycle.com.br/o-que-e-gitops/) - OK <br>
+[O que é GitOps ? - II](https://www.youtube.com/watch?v=aoHNvFY_o18) - OK <br>
 
 **Certificações**
 
