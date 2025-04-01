@@ -5,8 +5,7 @@
 [[É usado para fazer Deploy em ambintes de Kubernetes]]
 
 [O que é Argo CD I](https://codefresh.io/learn/argo-cd/) <br>
-[O que é Argo CD II](https://nobug.com.br/o-que-e-o-argo-cd-e-como-funciona/) <br>
-[O que é Argo CD III](https://argo-cd.readthedocs.io/en/stable/) <br>
+[O que é Argo CD II](https://argo-cd.readthedocs.io/en/stable/) <br>
 
 [O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM) <br>
 [Deploy Contínuo com GitOps e ArgoCD](https://www.youtube.com/watch?v=63HGUgQXD1w) <br>
