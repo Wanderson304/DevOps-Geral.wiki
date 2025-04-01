@@ -19,9 +19,3 @@
 
 [Integração contínua com GitHub Actions](https://www.udemy.com/course/integracao-continua-com-github-actions/?srsltid=AfmBOooCLyT0yUXS1mw3JiKQmdjzrkTaHWr2SzJtMd-aBYD5c8vVkggf&couponCode=2021PM25) <br>
 [GitHub Actions: The Complete Guide from Beginner to Expert](https://www.udemy.com/course/mastering-github-actions-beginner-to-expert/?srsltid=AfmBOop6NsnVWzEDjuKMzJKYQ5ao7DeS03uL-RmPcqkkc0uQyKd_ZXVW&couponCode=2021PM25) <br>
-
-
-
-
-
-
