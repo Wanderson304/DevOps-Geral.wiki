@@ -1,6 +1,7 @@
 **Argo CD**
 
 [Doc Argo CD](https://argo-cd.readthedocs.io/en/stable/) <br>
+[Livro Descomplicando ArgoCD](https://github.com/badtuxx/DescomplicandoArgoCD/tree/main) <br>
 
 [[É usado para fazer Deploy em ambintes de Kubernetes]]
 
