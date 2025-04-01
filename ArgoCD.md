@@ -9,7 +9,7 @@
 
 [O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM) <br>
 [Deploy Contínuo com GitOps e ArgoCD](https://www.youtube.com/watch?v=63HGUgQXD1w) <br>
-[O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=Sl96nxgWO6U) <br>
+[O que é GitOps e como implementar com ArgoCD - II](https://www.youtube.com/watch?v=Sl96nxgWO6U) <br>
 [Como implementar GitOps com ArgoCD na prática](https://www.youtube.com/watch?v=Sl96nxgWO6U) <br>
 [Descomplicando o ArgoCD e o GitOps! Com livro grátis e desafio prático!](https://www.youtube.com/watch?v=TDvA2vAQCF8) <br>
 [Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE) <br>
