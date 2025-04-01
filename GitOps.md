@@ -10,8 +10,8 @@
 [O que é GitOps? - I](https://fullcycle.com.br/o-que-e-gitops/) - OK <br>
 [O que é GitOps ? - II](https://www.youtube.com/watch?v=aoHNvFY_o18) - OK <br>
 
-[O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM&t=43s) - ... <br>
-[Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE&t=83s) <br>
+[O que é GitOps e como implementar com ArgoCD](https://www.youtube.com/watch?v=4CtHL0XXdMM&t=43s) - OK <br>
+[Curso ArgoCD 101 - Do Zero ao GitOps na prática](https://www.youtube.com/watch?v=E_jIbfix1JE&t=83s) - ... <br>
 
 **Certificações**
 
