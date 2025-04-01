@@ -1,6 +1,7 @@
 **GitOps**
 
 [Site Oficial](https://opengitops.dev/) <br>
+[GitHub Oficial](https://github.com/open-gitops/project/blob/main/README.md#repositories) <br>
 
 [[Obs:]] Não é uma ferramenta é uma metodologia que usa ferramentas de entrega e controle de código como Git e ArgoCD
 
