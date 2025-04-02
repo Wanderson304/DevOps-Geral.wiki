@@ -9,6 +9,7 @@
 [GitOps - Operations by Pull Request [B] - Alexis Richardson, Weaveworks & William Denniss, Google](https://www.youtube.com/watch?v=BSqE2RqctNs) - OK <br>
 [GitOps: o que é?](https://www.alura.com.br/artigos/o-que-e-git-ops) - OK <br>
 [O GitOps é a próxima grande novidade no DevOps?](https://www.atlassian.com/br/git/tutorials/gitops#:~:text=O%20que%20%C3%A9%20GitOps%3F,sistema%20de%20controle%20de%20origem.) - OK <br>
+[Arquitetura baseada em push vs. pull no GitOps](https://www.linode.com/pt/blog/devops/push-vs-pull-based-architecture-in-gitops/) - OK <br>
 
 [O que é GitOps? - I](https://fullcycle.com.br/o-que-e-gitops/) - OK <br>
 [O que é GitOps ? - II](https://www.youtube.com/watch?v=aoHNvFY_o18) - OK <br>
