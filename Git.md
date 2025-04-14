@@ -10,7 +10,7 @@ Associado a [GitHub Actions](https://github.com/Wanderson304/DevOps-Geral/wiki/G
 
 [Installing Git on CentOS 9](https://reintech.io/blog/installing-configuring-git-centos-9)<br>
 
-[Git  - Desafio Azure Avançado]() - ... <br>
+[Git  - Desafio Azure Avançado]() - Modulo 3 - Aula 2 - 00:08:00 <br>
 [Git e Github para Iniciantes](https://www.youtube.com/watch?v=IBClN6VpJDw&list=PLlAbYrWSYTiPA2iEiQ2PF_A9j__C4hi0A) - Aula 10 - ... <br>
 [Git e Github na Vida Real](https://www.youtube.com/watch?v=_Why5uCCrXc&list=PLlAbYrWSYTiNqugqFFWWsgONJsmc3eMpg) - <br>
 [Curso de Git e GitHub](https://www.youtube.com/watch?v=xEKo29OWILE&list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA) <br>
