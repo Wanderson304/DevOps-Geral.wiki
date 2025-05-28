@@ -15,7 +15,7 @@
 3.0 - [O mínimo de Docker pro profissional DevOps ](https://www.youtube.com/watch?v=n2UQ-HtfM0g) - [[Base]] - OK<br>
 3.1 - [Introdução ao docker](https://www.youtube.com/watch?v=ScmgXebitlQ&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT) - [[BASE]] - OK <br>
 
-3.2 - [Docker DCA](https://www.youtube.com/watch?v=U-GGoWq26C4&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) - Aula - 03 - 01:55:00<br>
+3.2 - [Docker DCA](https://www.youtube.com/watch?v=U-GGoWq26C4&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) - Aula - 03 - 02:00:00<br>
 3.2 - [Docker do Zero a Produção](https://www.youtube.com/watch?v=62jN36WLBLk) - OK<br>
 5 - [Docker: Compreendendo e utilizando !](https://www.udemy.com/course/docker-compreendendo-e-utilizando/)<br>
 6 - [Docker para Sysadmins e Developers](https://www.udemy.com/course/docker-para-sysadmins-e-developers/) <br>
