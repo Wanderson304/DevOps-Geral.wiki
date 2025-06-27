@@ -20,7 +20,6 @@
 5 - [Docker: Compreendendo e utilizando !](https://www.udemy.com/course/docker-compreendendo-e-utilizando/)<br>
 6 - [Docker para Sysadmins e Developers](https://www.udemy.com/course/docker-para-sysadmins-e-developers/) <br>
 7 - [Docker para DEV e Administradores de Redes](https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/?gclid=CjwKCAiAhKycBhAQEiwAgf19ese_3Lff5m2Vt3SylKas1LZL_MoOUHhT1TXCEeZ-bKeqWfJFsZvVnxoC-zQQAvD_BwE) <br>
-8 - [Mastering Docker the devops way by School of Devops®](https://www.udemy.com/course/zero-to-docker/) <br>
 
 Associado a [DevOps-Docker](https://github.com/Wanderson304/DevOps-Docker/wiki/1---Treinamentos) <br>
 
